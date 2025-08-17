@@ -1,0 +1,10 @@
+{
+  "id": "0c50b911",
+  "name": "Model_0c50b911",
+  "description": "Create a 3D model of a standard baseball bat suitable for adult players. The bat should be cylindrical with a smooth taper from the barrel to the handle. The total length of the bat should be 34 inches (approximately 864 mm). The barrel, which is the thickest part of the bat, should be about 64 mm in diameter and extend for roughly the top 10 inches (254 mm). The handle should gradually taper down to a diameter of 25 mm at the thinnest point, with a slight flared knob at the bottom for grip, around 40 mm in diameter and 10 mm tall. Use a single axis of revolution to generate the overall profile using a loft or revolve operation. Ensure that the surface is smooth and continuous without sharp transitions. The model should be exportable for 3D printing and should be centered on the vertical Z-axis with the knob at the bottom. Use millimeters as the unit of measurement throughout the model.",
+  "created_at": "2025-07-03T18:55:47.117117",
+  "generation_time": 14.526694297790527,
+  "vertex_count": 4524,
+  "html_path": "output_htmls\\cad_model_0c50b911.html",
+  "stl_path": "outputs\\cad_model_0c50b911.stl"
+}

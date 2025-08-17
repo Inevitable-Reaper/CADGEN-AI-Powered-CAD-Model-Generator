@@ -1,0 +1,10 @@
+{
+  "id": "f4cd92b5",
+  "name": "Model_f4cd92b5",
+  "description": "Create a hex bolt M8 x 25mm with:\n- Hexagonal head 13mm across flats\n- 25mm threaded shaft length\n- 1.25mm thread pitch\n- 5mm head height\n- Professional finish with chamfered edges\n",
+  "created_at": "2025-07-12T07:04:53.365520",
+  "generation_time": 7.724831581115723,
+  "vertex_count": 1572,
+  "html_path": "output_htmls\\cad_model_f4cd92b5.html",
+  "stl_path": "outputs\\cad_model_f4cd92b5.stl"
+}

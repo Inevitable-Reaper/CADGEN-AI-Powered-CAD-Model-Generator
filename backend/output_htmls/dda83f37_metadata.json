@@ -1,0 +1,10 @@
+{
+  "id": "dda83f37",
+  "name": "Model_dda83f37",
+  "description": "Create a spur gear with:\n- 20 teeth\n- 40mm pitch diameter\n- 5mm face width\n- 20\u00b0 pressure angle\n- 8mm center bore\n- Standard involute tooth profile",
+  "created_at": "2025-07-08T00:27:10.763569",
+  "generation_time": 10.313720226287842,
+  "vertex_count": 3984,
+  "html_path": "output_htmls\\cad_model_dda83f37.html",
+  "stl_path": "outputs\\cad_model_dda83f37.stl"
+}

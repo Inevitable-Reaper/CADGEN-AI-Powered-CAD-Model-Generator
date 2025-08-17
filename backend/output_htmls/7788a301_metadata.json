@@ -1,0 +1,10 @@
+{
+  "id": "7788a301",
+  "name": "Model_7788a301",
+  "description": "Create a coffee mug with handle, 250ml capacity",
+  "created_at": "2025-07-06T18:27:51.750742",
+  "generation_time": 14.91942048072815,
+  "vertex_count": 3048,
+  "html_path": "output_htmls\\cad_model_7788a301.html",
+  "stl_path": "outputs\\cad_model_7788a301.stl"
+}

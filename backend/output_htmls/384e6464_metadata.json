@@ -1,0 +1,10 @@
+{
+  "id": "384e6464",
+  "name": "Model_384e6464",
+  "description": "Make a u shape pipe \n",
+  "created_at": "2025-07-06T19:12:53.869016",
+  "generation_time": 24.65422248840332,
+  "vertex_count": 6216,
+  "html_path": "output_htmls\\cad_model_384e6464.html",
+  "stl_path": "outputs\\cad_model_384e6464.stl"
+}

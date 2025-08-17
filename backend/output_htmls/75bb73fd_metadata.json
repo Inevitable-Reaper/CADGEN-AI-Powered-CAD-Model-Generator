@@ -1,0 +1,10 @@
+{
+  "id": "75bb73fd",
+  "name": "Model_75bb73fd",
+  "description": "Design a 3D phone stand that can securely hold a smartphone in both vertical and horizontal orientations. The stand should have an L-shaped profile, where the back support leans at a 60-degree angle from the base. The base platform should be 100 millimeters long, 70 millimeters wide, and 5 millimeters thick, providing stability. The back support wall should be 100 millimeters high and 3 millimeters thick, connected at the rear edge of the base. Add a curved cradle slot at the base-back intersection, with a depth of 15 millimeters and a width of 12 millimeters, to hold the phone securely without slipping. Include a rectangular cutout (20 mm x 10 mm) in the back panel for cable management. Optionally, add anti-slip pads as raised circular extrusions (3 mm tall, 8 mm diameter) on the underside of the base at the corners. Ensure all edges are slightly filleted (2 mm radius) for comfort and a polished look.",
+  "created_at": "2025-06-30T02:27:17.351066",
+  "generation_time": 30.486194849014282,
+  "vertex_count": 6096,
+  "html_path": "output_htmls\\cad_model_75bb73fd.html",
+  "stl_path": "outputs\\cad_model_75bb73fd.stl"
+}

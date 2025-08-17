@@ -1,0 +1,10 @@
+{
+  "id": "1073094e",
+  "name": "Model_1073094e",
+  "description": "Generate a pivot bracket with 45-degree L-configuration, vertical block and horizontal rod mount",
+  "created_at": "2025-07-12T07:01:58.089972",
+  "generation_time": 12.185294151306152,
+  "vertex_count": 2682,
+  "html_path": "output_htmls\\cad_model_1073094e.html",
+  "stl_path": "outputs\\cad_model_1073094e.stl"
+}

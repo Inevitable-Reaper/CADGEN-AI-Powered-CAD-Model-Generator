@@ -1,0 +1,10 @@
+{
+  "id": "f9d8f2c6",
+  "name": "Model_f9d8f2c6",
+  "description": "Start by creating a rectangular solid base using the BOX command, with dimensions 80 units in length (along the X-axis), 50 units in width (along the Y-axis), and 10 units in height (along the Z-axis). Place the base such that its bottom-left corner is at the origin point (0, 0, 0). Now, create a cylindrical hole centered on the top face of the base by drawing a cylinder with a radius of 7.5 units and height 10 units using the CYLINDER command. Position the cylinder\u2019s base center at (40, 25, 0), which is the center of the base, and make it extrude upward along the Z-axis. Use the SUBTRACT command to remove this cylinder from the base, forming a clean circular hole through it.\n\nNext, create two vertical side blocks (walls) that sit flush on the base and extend upward. Use the BOX command to create the first wall starting at point (10, 0, 10), with dimensions 20 units in length (X-axis), 10 units in width (Y-axis), and 20 units in height (Z-axis). Create the second wall starting at point (50, 0, 10) with the same dimensions. These two blocks will form a U-shaped channel in between them, perfectly centered on the front side of the base.\n\nNow, to add the rear cylindrical rod, use the CYLINDER command to draw a solid with a radius of 5 units and a length of 30 units. Place the base center of the cylinder at point (80, 25, 5) \u2014 the midpoint of the rear face of the base, vertically centered \u2014 and extrude it along the positive X-axis (so the cylinder extends from the rear right edge and appears properly attached).\n\nFinally, use the UNION command to combine the base, the two vertical side blocks, and the rear cylindrical rod into one unified 3D solid model. Ensure that all parts are touching and flush, with no overlapping or gaps.",
+  "created_at": "2025-07-06T19:04:39.532411",
+  "generation_time": 15.55027461051941,
+  "vertex_count": 2040,
+  "html_path": "output_htmls\\cad_model_f9d8f2c6.html",
+  "stl_path": "outputs\\cad_model_f9d8f2c6.stl"
+}

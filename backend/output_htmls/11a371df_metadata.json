@@ -1,0 +1,10 @@
+{
+  "id": "11a371df",
+  "name": "Model_11a371df",
+  "description": "Create a rectangular base using the BOX command with dimensions 80 units (length) \u00d7 50 units (width) \u00d7 10 units (height).\nOn the top face of the base, use the CYLINDER command to create a hole at the center of the rectangle with a diameter of 15 units and height of 10 units, then use SUBTRACT to remove it from the base.\nOn the left and right edges of the base, build two vertical blocks using BOX with dimensions 10\u00d720\u00d720 units each, placed symmetrically at the back corners to form a U-shape notch in the middle.\nLeave a 20-unit gap between these two vertical blocks to make the U-cut.\nOn the backside of the base (opposite side of the U-cut), attach a cylindrical rod using the CYLINDER command with diameter 10 units and length 30 units, aligned centrally and extending outward.\nUse UNION to join all parts (blocks and rod) into a single solid model.",
+  "created_at": "2025-07-06T18:46:22.582424",
+  "generation_time": 15.308180332183838,
+  "vertex_count": 1728,
+  "html_path": "output_htmls\\cad_model_11a371df.html",
+  "stl_path": "outputs\\cad_model_11a371df.stl"
+}

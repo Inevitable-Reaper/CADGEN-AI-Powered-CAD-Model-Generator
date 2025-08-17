@@ -1,0 +1,10 @@
+{
+  "id": "e3386fae",
+  "name": "Model_e3386fae",
+  "description": "Start by creating a solid rectangular base using the BOX command with dimensions 80 units in length, 50 units in width, and 10 units in height, starting from the origin point (0, 0, 0). Next, add a hole at the center of the base by creating a cylinder with a radius of 7.5 units and height of 10 units using the CYLINDER command, placing its base center at the midpoint of the top face of the base, which is at coordinates (40, 25, 0). Use the SUBTRACT command to remove this cylinder from the base, forming a central circular hole. To form the two side walls, create two boxes that rest directly on top of the base. The first box should start at point (0, 15, 10) and have dimensions of 10 units in length, 20 units in width, and 20 units in height. The second box should start at point (70, 15, 10) and have the same dimensions. These two walls will form a U-shaped opening at the front face of the base. Now, to create the cylindrical rod at the back, use the CYLINDER command again to draw a rod with a radius of 5 units and height of 30 units, starting from the point (0, 25, 5) and extruding in the negative X direction so that the rod runs from (0, 25, 5) to (\u221230, 25, 5). Finally, use the UNION command to join the base, the two vertical side walls, and the rear cylindrical rod into one single solid object. This completes the fully connected 3D part.",
+  "created_at": "2025-07-06T18:53:27.582811",
+  "generation_time": 77.6460964679718,
+  "vertex_count": 2016,
+  "html_path": "output_htmls\\cad_model_e3386fae.html",
+  "stl_path": "outputs\\cad_model_e3386fae.stl"
+}

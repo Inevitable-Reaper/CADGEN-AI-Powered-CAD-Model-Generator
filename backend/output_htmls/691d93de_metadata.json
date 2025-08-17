@@ -1,0 +1,10 @@
+{
+  "id": "691d93de",
+  "name": "Model_691d93de",
+  "description": "Create a drill jig for:\n- 6mm holes on 25mm spacing\n- Self-centering design\n- Hardened steel bushings\n- Clamp mounting points\n- Compact portable design",
+  "created_at": "2025-07-06T19:41:04.908389",
+  "generation_time": 14.454212188720703,
+  "vertex_count": 10740,
+  "html_path": "output_htmls\\cad_model_691d93de.html",
+  "stl_path": "outputs\\cad_model_691d93de.stl"
+}

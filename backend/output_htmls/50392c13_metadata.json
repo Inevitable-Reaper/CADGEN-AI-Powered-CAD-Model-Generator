@@ -1,0 +1,10 @@
+{
+  "id": "50392c13",
+  "name": "Model_50392c13",
+  "description": "Design a personalized keychain that forms the word \"YASH\" in capital letters. Each letter should be modeled as a 3D solid extrusion, and all letters should be arranged horizontally in a single line. The keychain should have a keyring hole on the top-left or top-right corner. All characters will be connected or merged into a single solid body.\n\n",
+  "created_at": "2025-06-30T02:17:19.354387",
+  "generation_time": 16.685847997665405,
+  "vertex_count": 1914,
+  "html_path": "output_htmls\\cad_model_50392c13.html",
+  "stl_path": "outputs\\cad_model_50392c13.stl"
+}

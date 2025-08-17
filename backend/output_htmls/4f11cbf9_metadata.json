@@ -1,0 +1,10 @@
+{
+  "id": "4f11cbf9",
+  "name": "Model_4f11cbf9",
+  "description": "Create a 3D model of a standard LEGO block measuring 31.8 mm in length, 15.8 mm in width, and 9.6 mm in height. The top surface should have 2 rows of 4 cylindrical studs, each 4.8 mm in diameter and 1.8 mm in height, evenly spaced 8 mm apart (center-to-center) both horizontally and vertically. The bottom side should feature hollow cylindrical tubes to allow interlocking with other bricks\u2014two hollow tubes centered between each pair of studs along the length, with a wall thickness of 0.9 mm. Ensure sharp, precise edges with a tolerance of \u00b10.1 mm, and use a bright red plastic material for the surface finish to resemble a real LEGO brick.",
+  "created_at": "2025-07-06T18:29:20.873767",
+  "generation_time": 17.38524842262268,
+  "vertex_count": 15156,
+  "html_path": "output_htmls\\cad_model_4f11cbf9.html",
+  "stl_path": "outputs\\cad_model_4f11cbf9.stl"
+}

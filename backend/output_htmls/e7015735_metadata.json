@@ -1,0 +1,10 @@
+{
+  "id": "e7015735",
+  "name": "Model_e7015735",
+  "description": "design a keychain in the shape of the word \"YASH\" using a CAD multi-agent system with CadQuery, the model should construct the keychain by first generating the word YA in uppercase block-style letters using a sans-serif font such as Arial Bold for clean edges and good 3D printability. The height of each letter should be approximately 20 millimeters, and the entire word should be arranged horizontally along the X-axis. The thickness of the keychain, which corresponds to the depth of the 3D extrusion along the Z-axis, should be 5 millimeters. A small spacing of about 2 millimeters should be maintained between each letter before fusion so that the letters don\u2019t appear overly compressed. All letters must be merged or fused into a single solid body to ensure structural integrity during 3D printing or manufacturing. Once the text body is extruded, a keyring hole must be created on either the top-left corner of the 'Y' or the top-right corner of the 'H', depending on visual balance. This hole should be a circular cutout with a diameter of 5 millimeters, and it should be placed with an offset of 3 millimeters from both the top and side edges to avoid weakening the structure. The keychain should lie flat on the XY-plane, and the Z-axis should be the direction of extrusion. Optionally, a slight fillet can be applied to the top edges of the letters for a smoother look and safer handling. The final model should be a clean, single-body 3D object ready for 3D printing, CNC, or laser cutting.",
+  "created_at": "2025-06-30T02:20:31.096869",
+  "generation_time": 17.196470975875854,
+  "vertex_count": 360,
+  "html_path": "output_htmls\\cad_model_e7015735.html",
+  "stl_path": "outputs\\cad_model_e7015735.stl"
+}

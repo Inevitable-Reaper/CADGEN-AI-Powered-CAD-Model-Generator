@@ -1,0 +1,10 @@
+{
+  "id": "deda862a",
+  "name": "Model_deda862a",
+  "description": "Create a dice tower:\n- 150mm height\n- Randomizing baffles\n- Felt-lined chute\n- Compact base\n- Easy assembly design",
+  "created_at": "2025-07-06T19:27:29.341887",
+  "generation_time": 14.197468996047974,
+  "vertex_count": 168,
+  "html_path": "output_htmls\\cad_model_deda862a.html",
+  "stl_path": "outputs\\cad_model_deda862a.stl"
+}

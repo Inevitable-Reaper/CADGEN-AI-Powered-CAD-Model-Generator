@@ -1,0 +1,10 @@
+{
+  "id": "5cc44887",
+  "name": "Model_5cc44887",
+  "description": "Create a marine rope pulley:\n- 80mm diameter\n- Deep U-groove for 12mm rope\n- Corrosion resistant design\n- Ball bearing mounting\n- Side plates for rope retention\n- Shackle mounting holes",
+  "created_at": "2025-07-06T19:37:29.377080",
+  "generation_time": 75.8775143623352,
+  "vertex_count": 9192,
+  "html_path": "output_htmls\\cad_model_5cc44887.html",
+  "stl_path": "outputs\\cad_model_5cc44887.stl"
+}

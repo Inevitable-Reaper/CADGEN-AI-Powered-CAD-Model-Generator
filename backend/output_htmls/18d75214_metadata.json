@@ -1,0 +1,10 @@
+{
+  "id": "18d75214",
+  "name": "Model_18d75214",
+  "description": "Design a pulley with keyway:\n- 60mm diameter\n- V-belt groove profile\n- 8mm keyway\n- Hub and web design\n- Balanced construction",
+  "created_at": "2025-07-06T19:33:34.198033",
+  "generation_time": 16.057067394256592,
+  "vertex_count": 6972,
+  "html_path": "output_htmls\\cad_model_18d75214.html",
+  "stl_path": "outputs\\cad_model_18d75214.stl"
+}

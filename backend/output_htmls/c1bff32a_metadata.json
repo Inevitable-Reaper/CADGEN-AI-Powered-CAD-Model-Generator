@@ -1,0 +1,10 @@
+{
+  "id": "c1bff32a",
+  "name": "Model_c1bff32a",
+  "description": "Create a profile of a sharpened \nbowie knife 15 cms long without the handle\n",
+  "created_at": "2025-06-30T02:24:01.213201",
+  "generation_time": 92.96953105926514,
+  "vertex_count": 156,
+  "html_path": "output_htmls\\cad_model_c1bff32a.html",
+  "stl_path": "outputs\\cad_model_c1bff32a.stl"
+}

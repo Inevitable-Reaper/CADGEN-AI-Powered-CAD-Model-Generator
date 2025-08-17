@@ -1,0 +1,10 @@
+{
+  "id": "ca3c617d",
+  "name": "Model_ca3c617d",
+  "description": "Design a spur gear with 24 teeth, a pitch diameter of 60mm, and a 5mm bore",
+  "created_at": "2025-06-29T14:11:43.234475",
+  "generation_time": 14.32856822013855,
+  "vertex_count": 3240,
+  "html_path": "output_htmls\\cad_model_ca3c617d.html",
+  "stl_path": "outputs\\cad_model_ca3c617d.stl"
+}

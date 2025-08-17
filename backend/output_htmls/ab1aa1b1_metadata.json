@@ -1,0 +1,10 @@
+{
+  "id": "ab1aa1b1",
+  "name": "Model_ab1aa1b1",
+  "description": "Create a 3D CAD model of a 90-degree elbow pipe with square flanges on both ends. The model consists of a cylindrical pipe bent at a right angle (90 degrees) with a consistent outer diameter of 60 mm and a wall thickness of 5 mm. Each end of the pipe is connected to a square flange plate that is 100 mm x 100 mm in size and 12 mm thick. The flanges are perfectly centered on the pipe axis and have a central circular hole (inner diameter 50 mm) to match the pipe's internal bore.\n\nEach flange has four equally spaced bolt holes near the corners with a diameter of 10 mm. The bolt holes are located on a square pitch circle of 80 mm, centered around the main flange hole. The edges of the flange are slightly chamfered (1 mm). The curved pipe section should be smooth and tangent with both flange ends, maintaining a consistent curvature with a bend radius of 75 mm from the pipe centerline.\n\nEnsure all features are filleted and chamfered realistically to represent a machined or cast part. The final model should be a single solid part, fully joined together, suitable for CNC milling or 3D printing. All axes should be aligned such that the two flanges lie in planes perpendicular to each other.",
+  "created_at": "2025-07-06T19:09:47.303684",
+  "generation_time": 97.5237340927124,
+  "vertex_count": 21486,
+  "html_path": "output_htmls\\cad_model_ab1aa1b1.html",
+  "stl_path": "outputs\\cad_model_ab1aa1b1.stl"
+}

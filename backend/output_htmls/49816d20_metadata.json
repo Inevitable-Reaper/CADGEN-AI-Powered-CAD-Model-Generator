@@ -1,0 +1,10 @@
+{
+  "id": "49816d20",
+  "name": "Model_49816d20",
+  "description": "Design a motor mounting bracket for:\n- NEMA 17 stepper motor\n- 42mm bolt pattern\n- M3 mounting holes\n- 10mm bracket thickness\n- Vibration dampening features",
+  "created_at": "2025-07-06T19:38:51.991347",
+  "generation_time": 25.272088527679443,
+  "vertex_count": 5412,
+  "html_path": "output_htmls\\cad_model_49816d20.html",
+  "stl_path": "outputs\\cad_model_49816d20.stl"
+}

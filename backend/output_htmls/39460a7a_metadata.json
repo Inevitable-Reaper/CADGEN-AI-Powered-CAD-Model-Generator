@@ -1,0 +1,10 @@
+{
+  "id": "39460a7a",
+  "name": "Model_39460a7a",
+  "description": "Create a universal joint:\n- Cross-pin design\n- Needle bearing races\n- Grease fitting provisions\n- Precision machined surfaces\n- Angular compensation capability",
+  "created_at": "2025-07-06T19:28:51.783251",
+  "generation_time": 24.103232622146606,
+  "vertex_count": 6132,
+  "html_path": "output_htmls\\cad_model_39460a7a.html",
+  "stl_path": "outputs\\cad_model_39460a7a.stl"
+}

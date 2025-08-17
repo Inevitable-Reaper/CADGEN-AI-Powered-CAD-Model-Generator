@@ -1,0 +1,10 @@
+{
+  "id": "eabba140",
+  "name": "Model_eabba140",
+  "description": "Create a PCB enclosure for:\n- 100mm x 70mm PCB\n- 25mm internal height\n- Snap-fit lid design\n- Ventilation slots on sides\n- Cable entry port\n- Wall mounting holes",
+  "created_at": "2025-07-10T23:19:35.227260",
+  "generation_time": 22.19668674468994,
+  "vertex_count": 6462,
+  "html_path": "output_htmls\\cad_model_eabba140.html",
+  "stl_path": "outputs\\cad_model_eabba140.stl"
+}

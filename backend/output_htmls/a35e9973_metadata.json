@@ -1,0 +1,10 @@
+{
+  "id": "a35e9973",
+  "name": "Model_a35e9973",
+  "description": "Create a 3D mechanical mounting bracket with three circular pads arranged in a triangular fashion. The base is a single solid body formed by extruding a 2D sketch of three joined circles, where the two smaller pads are connected to a central larger pad via flat tangents.\n\nThe central pad should be a cylinder with a diameter of 40 mm and a height of 15 mm, with a through-hole of diameter 20 mm in the center.\n\nFrom the center of the large circle, extend two arms at roughly 120 degrees apart, ending in smaller cylinders of 20 mm diameter and the same height (15 mm).\n\nEach of the smaller pads should also have a through-hole of 8 mm diameter, centered in each pad.\n\nThe base profile should be a single planar sketch, extruded uniformly.\n\nEnsure the top faces of all three pads are coplanar, and all cylinders are joined as one solid.\n\nAlign the Z-axis as the extrusion direction.\n\n",
+  "created_at": "2025-07-06T19:21:02.421295",
+  "generation_time": 75.77977418899536,
+  "vertex_count": 9108,
+  "html_path": "output_htmls\\cad_model_a35e9973.html",
+  "stl_path": "outputs\\cad_model_a35e9973.stl"
+}

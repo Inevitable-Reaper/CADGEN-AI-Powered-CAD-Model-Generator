@@ -1,0 +1,10 @@
+{
+  "id": "030233ed",
+  "name": "Model_030233ed",
+  "description": "Create a wheel spacer for:\n- 5x114.3 bolt pattern\n- 67.1mm center bore\n- 20mm thickness\n- M12x1.5 studs\n- Hub-centric design",
+  "created_at": "2025-07-06T19:30:39.207117",
+  "generation_time": 15.308663606643677,
+  "vertex_count": 10644,
+  "html_path": "output_htmls\\cad_model_030233ed.html",
+  "stl_path": "outputs\\cad_model_030233ed.stl"
+}
